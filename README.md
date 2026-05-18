@@ -23,12 +23,12 @@ This SDK implements the Nuncio specification, making it easy to:
 
 Install the official package via pip:
 ```bash
-pip install nuncio-sdk-python
+pip install nuncio
 ```
 
 Or using `uv`:
 ```bash
-uv pip install nuncio-sdk-python
+uv pip install nuncio
 ```
 
 ---

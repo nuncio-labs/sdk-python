@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nuncio"
-version = "0.1.2"
+version = "0.1.3"
 description = "Nuncio Communication Protocol Core Python SDK"
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -25,3 +25,9 @@ packages = ["nuncio"]
 
 [tool.setuptools.package-data]
 nuncio = ["py.typed"]
+
+[dependency-groups]
+dev = [
+    "build>=1.5.0",
+    "twine>=6.2.0",
+]

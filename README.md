@@ -1,4 +1,4 @@
-# Nuncio Python SDK (`nuncio-sdk-python`)
+# Nuncio Python SDK (`nuncio`)
 
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Python Versions](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-indigo.svg)](#)

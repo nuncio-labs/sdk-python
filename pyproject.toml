@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nuncio-sdk-python"
+version = "0.1.2"
+description = "Nuncio Communication Protocol Core Python SDK"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+  "protobuf>=6.31.1,<7.0.0",
+  "websockets>=12.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "grpcio-tools>=1.80.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+packages = ["nuncio"]
+
+[tool.setuptools.package-data]
+nuncio = ["py.typed"]

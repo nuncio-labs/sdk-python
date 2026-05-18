@@ -1,0 +1,5 @@
+include README.md
+include LICENSE
+include NOTICE
+include proto/aicp.proto
+recursive-include aicp py.typed
